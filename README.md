@@ -95,4 +95,4 @@ make fmt     # gofmt -w
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 (MIT + No Claude) — see [LICENSE](LICENSE).
